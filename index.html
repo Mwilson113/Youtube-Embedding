@@ -15,54 +15,56 @@
 
     <section>
       <h2>Before You Begin</h2>
-      <p>Create an HTML page, a CSS file named <code>styles.css</code>, and an <code>assets</code> folder for your screenshots.</p>
+      <p>Create an HTML page, a CSS file named <code>styles.css</code>, and an <code>assets</code> folder for screenshots.</p>
     </section>
 
     <section>
       <h2>Step 1: Find an Embed-Enabled Video</h2>
-      <p>Open YouTube and find a suitable video. Confirm that you can use it, such as a public or Creative Commons video with appropriate content.</p>
-      <img src="assets/step-1.jpg" alt="YouTube search page showing a selected video">
+      <p>Open YouTube and find a suitable video. Confirm that you can use it and that it is available for embedding.</p>
+      <img src="assets/step-1.jpg" alt="YouTube search page showing a selected video" loading="lazy">
     </section>
 
     <section>
       <h2>Step 2: Open the Share Menu</h2>
       <p>Below the video, select <strong>Share</strong>. The sharing options will appear.</p>
-      <img src="assets/step-2.jpg" alt="The YouTube Share button">
+      <img src="assets/step-2.jpg" alt="The YouTube Share button" loading="lazy">
     </section>
 
     <section>
       <h2>Step 3: Select Embed</h2>
-      <p>In the sharing menu, select <strong>Embed</strong>. YouTube will display an iframe code and a preview of the video.</p>
-      <img src="assets/step-3.jpg" alt="YouTube sharing menu with Embed selected">
+      <p>In the sharing menu, select <strong>Embed</strong>. YouTube will display an iframe code and a preview.</p>
+      <img src="assets/step-3.jpg" alt="YouTube sharing menu with Embed selected" loading="lazy">
     </section>
 
     <section>
       <h2>Step 4: Copy the Embed Code</h2>
       <p>Copy the entire iframe code, or select <strong>Copy</strong> if that button is available.</p>
-      <img src="assets/step-4.jpg" alt="YouTube embed code with the copy button">
+      <img src="assets/step-4.jpg" alt="YouTube embed code with the copy button" loading="lazy">
     </section>
 
     <section>
       <h2>Step 5: Paste the Code into the HTML</h2>
-      <p>Open your HTML file in an editor. Paste the iframe code inside the location where you want the video to appear. Use a container if you want the video to resize with the page.</p>
+      <p>Open your HTML file in an editor. Paste the iframe code inside the location where you want the video to appear.</p>
 
       <pre><code>&lt;div class="video-container"&gt;
   &lt;iframe
-    src="https://www.youtube.com/embed/aqz-KE-bpKQ"
+    src="https://www.youtube.com/embed/he8iI9_ioyk"
     title="YouTube video player"
     allow="accelerometer; autoplay; clipboard-write;
-           encrypted-media; gyroscope; picture-in-picture"
+           encrypted-media; gyroscope; picture-in-picture;
+           web-share"
+    referrerpolicy="strict-origin-when-cross-origin"
     allowfullscreen&gt;
   &lt;/iframe&gt;
 &lt;/div&gt;</code></pre>
 
-      <img src="assets/step-5.jpg" alt="HTML editor containing the pasted YouTube iframe code">
+      <img src="assets/step-5.jpg" alt="HTML editor containing the pasted YouTube iframe code" loading="lazy">
     </section>
 
     <section>
       <h2>Step 6: Save and Open the Page</h2>
       <p>Save both files. Open the HTML file in a browser and confirm that the video loads and the play button works.</p>
-      <img src="assets/step-6.jpg" alt="Browser displaying the completed embedded video">
+      <img src="assets/step-6.jpg" alt="Browser displaying the completed embedded video" loading="lazy">
     </section>
 
     <section class="example">
@@ -71,9 +73,10 @@
 
       <div class="video-container">
         <iframe
-          src="https://www.youtube.com/embed/aqz-KE-bpKQ"
+          src="https://www.youtube.com/embed/he8iI9_ioyk"
           title="YouTube video player"
-          allow="accelerometer; autoplay; clipboard-write; encrypted-media; gyroscope; picture-in-picture"
+          allow="accelerometer; autoplay; clipboard-write; encrypted-media; gyroscope; picture-in-picture; web-share"
+          referrerpolicy="strict-origin-when-cross-origin"
           allowfullscreen>
         </iframe>
       </div>
